@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Dotori Apps & Technical Guides
+  structure:
+    - type: space
+      key: space-docs
+      title: Dotori Guides
+      path: docs
+      default: true
+      content:
+        directory: ./
+        language: en
