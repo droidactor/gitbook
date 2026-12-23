@@ -20,7 +20,7 @@ This is WezTerm with the settings I use every day. The Catppuccin Macchiato them
 
 ## One line changes the theme
 
-The WezTerm configuration file is `.wezterm.lua` in your home folder. On Windows that is `C:\Users\<you>\.wezterm.lua`, and I described creating it in the first post. Add one line with a theme name and save. WezTerm watches the file and reloads it the moment you save, so you do not need to restart the window.
+The WezTerm configuration file is `.wezterm.lua` in your home folder. On Windows that is `C:\Users\<you>\.wezterm.lua`, and I described creating it in [the first post](wezterm-windows-korean-tmux.md). Add one line with a theme name and save. WezTerm watches the file and reloads it the moment you save, so you do not need to restart the window.
 
 The official docs say WezTerm ships with over 700 color schemes. I counted them in the version installed on my PC (build 20260331) and got 1,113. They come from collections such as iTerm2-Color-Schemes, base16, Gogh and terminal.sexy. The full list with previews is on the [official Color Schemes page](https://wezterm.org/colorschemes/index.html), grouped by first letter.
 
@@ -121,7 +121,7 @@ end)
 
 `0.2cell` means one fifth of a character cell, so the border scales with the font size. Only the first `format-tab-title` handler in the file runs, so keep it in one place.
 
-Look again at the bottom left of the first screen: when the leader key Ctrl+U is pressed, a lavender block with a wave icon appears at the left end of the tab bar. It shows that WezTerm is waiting for the next key, and it uses the same lavender as the border. How to build it is in the leader indicator part of the first post. The keys you press after the leader are listed in the shortcut menu post.
+Look again at the bottom left of the first screen: when the leader key Ctrl+U is pressed, a lavender block with a wave icon appears at the left end of the tab bar. It shows that WezTerm is waiting for the next key, and it uses the same lavender as the border. How to build it is in the leader indicator part of [the first post](wezterm-windows-korean-tmux.md). The keys you press after the leader are listed in the shortcut menu post.
 
 ## Pick one theme for light mode and one for dark mode
 
@@ -178,3 +178,7 @@ You can also rework a whole theme. Catppuccin's page shows an example that copie
 Change the WezTerm theme with one `color_scheme` line and override only the colors that bother you with `colors`. The tab bar follows the theme, so you only type in colors the theme lacks, such as the border. If you choose a theme with a light variant, it can switch with the Windows mode on its own. My full configuration is in [the published .wezterm.lua file](https://droidactor.github.io/assets/downloads/wezterm.lua).
 
 Add `config.color_scheme = "Catppuccin Macchiato"` to your configuration file now and save it.
+
+## Related articles
+
+- [WezTerm: One Terminal, CJK and tmux](wezterm-windows-korean-tmux.md)
