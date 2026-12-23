@@ -64,3 +64,7 @@ Fetch with `git clone --bare <url> .bare` and create the `.git` pointer file. Th
 The real cost of a branch switch is not swapping source but invalidating build output. A worktree separates the folders and takes that cost to zero. `add`, `list` and `remove` are all you need. Remember that a branch and a folder are one to one, and that `.git` is a file, and nothing goes wrong.
 
 Run `git worktree add ../hotfix -b hotfix` once in the repository you have open right now. The next post uses these folders as parallel work slots and merges them all in one line at the end.
+
+## Related articles
+
+- [Merging Many Worktrees Into One Line](git-worktree-linear-merge.md)
