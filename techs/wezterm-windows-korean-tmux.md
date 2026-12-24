@@ -363,3 +363,7 @@ Configuration file: a single [`.wezterm.lua`](https://droidactor.github.io/asset
 [Download .wezterm.lua](https://droidactor.github.io/assets/downloads/wezterm.lua)
 
 This is the complete configuration I currently use. Save it as [`.wezterm.lua`](https://droidactor.github.io/assets/downloads/wezterm.lua) in your home folder. Back up any existing configuration first, and adjust the Git Bash and MSYS paths, fonts and shell list for your PC. This file is newer than the examples above, so some shortcuts differ. In the attached file, press `Ctrl+U` then `s` to attach to the session, or `Ctrl+U` then `.` to see all shortcuts.
+
+## Related articles
+
+- [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)

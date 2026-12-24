@@ -182,3 +182,4 @@ Add `config.color_scheme = "Catppuccin Macchiato"` to your configuration file no
 ## Related articles
 
 - [WezTerm: One Terminal, CJK and tmux](wezterm-windows-korean-tmux.md)
+- [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)
