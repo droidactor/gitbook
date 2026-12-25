@@ -12,8 +12,11 @@
 * [The Number Pad Your Laptop Never Had](products/phone-as-bluetooth-numpad.md)
 * [Type on Any PC With Just Your Phone](products/phone-bluetooth-keyboard-app.md)
 * [Fix Your Phone's Mouse Connection](products/phone-mouse-connection-troubleshooting.md)
+* [Why MCMXCIV Is 1994](products/roman-numerals-explained.md)
 * [Scan a melody, hear it and fix the notes](products/scan-sheet-music-app.md)
+* [Find the SSH Host First, Then Verify It](products/ssh-terminal-android.md)
 * [Lost Your LG TV Remote? Use Your Phone](products/tv-remote-lost.md)
+* [Every Unit in a Category, One Screen](products/unit-converter-korean-measures.md)
 
 ## Technical Notes
 
@@ -22,5 +25,6 @@
 * [Merging Many Worktrees Into One Line](techs/git-worktree-linear-merge.md)
 * [WezTerm Themes: One Line and Tab Colors](techs/wezterm-color-scheme-theme.md)
 * [WezTerm 2: Twenty Leader Shortcuts](techs/wezterm-leader-cheatsheet.md)
+* [WezTerm 3: Sessions That Outlive Windows](techs/wezterm-unix-domain-persistence.md)
 * [WezTerm: One Terminal, CJK and tmux](techs/wezterm-windows-korean-tmux.md)
 * [What Should You Hand To an AI?](techs/what-to-delegate-to-ai.md)
