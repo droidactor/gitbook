@@ -367,3 +367,4 @@ This is the complete configuration I currently use. Save it as [`.wezterm.lua`](
 ## Related articles
 
 - [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)
+- [WezTerm 3: Sessions That Outlive Windows](wezterm-unix-domain-persistence.md)

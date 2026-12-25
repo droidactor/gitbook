@@ -162,7 +162,7 @@ end
 config.color_scheme = scheme_for_appearance(appearance())
 ```
 
-The code checks `wezterm.gui` first because the configuration is also read where there is no screen. The mux server that keeps sessions alive after you close the window is one such place, and there the code assumes dark mode. The [official example](https://wezterm.org/config/lua/wezterm.gui/get_appearance.html) does the same. My PC has the Windows app mode set to dark, and a window opened with this configuration picked Mocha. According to the official docs, WezTerm also notices a mode change while it is running and reloads the configuration.
+The code checks `wezterm.gui` first because the configuration is also read where there is no screen. [The mux server that keeps sessions alive after you close the window](wezterm-unix-domain-persistence.md) is one such place, and there the code assumes dark mode. The [official example](https://wezterm.org/config/lua/wezterm.gui/get_appearance.html) does the same. My PC has the Windows app mode set to dark, and a window opened with this configuration picked Mocha. According to the official docs, WezTerm also notices a mode change while it is running and reloads the configuration.
 
 ## Other people's touches
 
@@ -183,3 +183,4 @@ Add `config.color_scheme = "Catppuccin Macchiato"` to your configuration file no
 
 - [WezTerm: One Terminal, CJK and tmux](wezterm-windows-korean-tmux.md)
 - [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)
+- [WezTerm 3: Sessions That Outlive Windows](wezterm-unix-domain-persistence.md)
