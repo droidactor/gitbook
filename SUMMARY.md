@@ -17,6 +17,7 @@
 * [Find the SSH Host First, Then Verify It](products/ssh-terminal-android.md)
 * [Lost Your LG TV Remote? Use Your Phone](products/tv-remote-lost.md)
 * [Every Unit in a Category, One Screen](products/unit-converter-korean-measures.md)
+* [See Every Device on Your Wi-Fi](products/wifi-network-scanner-android.md)
 
 ## Technical Notes
 
