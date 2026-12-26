@@ -21,6 +21,7 @@
 
 ## Technical Notes
 
+* [From Alias to Function to Script](techs/alias-function-script.md)
 * [One Instruction File, Claude and Codex](techs/claude-codex-shared-instructions.md)
 * [git worktree: Branches as Folders](techs/git-worktree-basics.md)
 * [Merging Many Worktrees Into One Line](techs/git-worktree-linear-merge.md)
