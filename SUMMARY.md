@@ -6,7 +6,9 @@
 
 * [Dotori Apps to Scan and Try](products/banners.md)
 * [Present With Your Phone, Not a Clicker](products/bluetooth-ppt-remote.md)
+* [Business Cards to Contacts, Checked](products/business-card-scanner-app.md)
 * [One Amount, Every Currency on Your List](products/currency-converter-ecb-rates.md)
+* [Korean ID Photos, Cropped at Home](products/id-photo-app.md)
 * [Pair Once for Three Bluetooth Apps](products/one-pairing-three-hid-apps.md)
 * [Your Phone Is Already a Bluetooth Mouse](products/phone-as-bluetooth-mouse.md)
 * [The Number Pad Your Laptop Never Had](products/phone-as-bluetooth-numpad.md)
@@ -23,6 +25,8 @@
 
 * [From Alias to Function to Script](techs/alias-function-script.md)
 * [One Instruction File, Claude and Codex](techs/claude-codex-shared-instructions.md)
+* [Your Terminal Setup Is the Agent's Hands](techs/claude-desktop-vs-code-cli.md)
+* [Real Symlinks in Git Bash on Windows](techs/git-bash-windows-symlink.md)
 * [git worktree: Branches as Folders](techs/git-worktree-basics.md)
 * [Merging Many Worktrees Into One Line](techs/git-worktree-linear-merge.md)
 * [WezTerm Themes: One Line and Tab Colors](techs/wezterm-color-scheme-theme.md)
