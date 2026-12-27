@@ -19,6 +19,7 @@
 * [Receipt Scanning You Confirm Yourself](products/receipt-scanner-app.md)
 * [Why MCMXCIV Is 1994](products/roman-numerals-explained.md)
 * [Scan a melody, hear it and fix the notes](products/scan-sheet-music-app.md)
+* [Make a Chord Sheet From a Song File](products/song-to-chords-app.md)
 * [Find the SSH Host First, Then Verify It](products/ssh-terminal-android.md)
 * [Lost Your LG TV Remote? Use Your Phone](products/tv-remote-lost.md)
 * [Every Unit in a Category, One Screen](products/unit-converter-korean-measures.md)
