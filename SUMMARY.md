@@ -30,6 +30,7 @@
 * [From Alias to Function to Script](techs/alias-function-script.md)
 * [One Instruction File, Claude and Codex](techs/claude-codex-shared-instructions.md)
 * [Your Terminal Setup Is the Agent's Hands](techs/claude-desktop-vs-code-cli.md)
+* [Explorer First, or the Terminal?](techs/explorer-vs-terminal.md)
 * [Real Symlinks in Git Bash on Windows](techs/git-bash-windows-symlink.md)
 * [git worktree: Branches as Folders](techs/git-worktree-basics.md)
 * [Merging Many Worktrees Into One Line](techs/git-worktree-linear-merge.md)

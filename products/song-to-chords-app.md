@@ -65,6 +65,8 @@ Tap the save button at the top right of the sheet and choose an image or a PDF. 
 
 Your songs also stay on the first screen of the app, with every fix you made. Only use songs you have the right to use. Publishing or sharing a chord sheet may need permission from the song's rights holders.
 
+The [Dotori Song to Chords video](https://www.youtube.com/watch?v=6JJzItj7IHU) shows the app on a real phone, with sound recorded from the app. It opens a song file, fixes the wrong chords by ear, loops a hard part, picks a capo position and saves the sheet as a PDF. The song is a practice piece made for the video.
+
 ## When this app won't help
 
 The app writes only major chords, like C, and minor chords, like Am. It writes G7 as plain G, and a chord like D/F# may come out as something else. Expect more fixing in a song with a lot of those, or one that changes key halfway through. It doesn't write lyrics, melody notes or tabs.
