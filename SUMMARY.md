@@ -4,6 +4,7 @@
 
 ## Android Apps
 
+* [Preview each alarm's snooze schedule](products/alarm-snooze-schedule.md)
 * [Dotori Apps to Scan and Try](products/banners.md)
 * [Present With Your Phone, Not a Clicker](products/bluetooth-ppt-remote.md)
 * [Business Cards to Contacts, Checked](products/business-card-scanner-app.md)
@@ -11,6 +12,7 @@
 * [Korean ID Photos, Cropped at Home](products/id-photo-app.md)
 * [Learn Hangul on the Flight to Korea](products/learn-hangul-app.md)
 * [Why 3 Is Sam, Set or Se in Korean](products/learn-korean-numbers.md)
+* [Read Morse from Sound, Taps and Text](products/morse-code-decoder-app.md)
 * [Pair Once for Three Bluetooth Apps](products/one-pairing-three-hid-apps.md)
 * [Your Phone Is Already a Bluetooth Mouse](products/phone-as-bluetooth-mouse.md)
 * [The Number Pad Your Laptop Never Had](products/phone-as-bluetooth-numpad.md)
@@ -19,6 +21,7 @@
 * [Receipt Scanning You Confirm Yourself](products/receipt-scanner-app.md)
 * [Why MCMXCIV Is 1994](products/roman-numerals-explained.md)
 * [Scan a melody, hear it and fix the notes](products/scan-sheet-music-app.md)
+* [Seoul Subway Map in Your Language](products/seoul-subway-map-app.md)
 * [Make a Chord Sheet From a Song File](products/song-to-chords-app.md)
 * [Find the SSH Host First, Then Verify It](products/ssh-terminal-android.md)
 * [Lost Your LG TV Remote? Use Your Phone](products/tv-remote-lost.md)
@@ -40,3 +43,5 @@
 * [WezTerm 3: Sessions That Outlive Windows](techs/wezterm-unix-domain-persistence.md)
 * [WezTerm: One Terminal, CJK and tmux](techs/wezterm-windows-korean-tmux.md)
 * [What Should You Hand To an AI?](techs/what-to-delegate-to-ai.md)
+* [Catching Disk Hogs With WinDirStat](techs/windirstat-find-disk-hogs.md)
+* [Install Windows Programs From One Line](techs/windows-package-manager.md)
