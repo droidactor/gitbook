@@ -73,6 +73,6 @@ Turning a recording into notation is a different task. For an unaccompanied audi
 
 Photos and PDFs are processed on the phone without being sent to a server. Choose files through Android's photo and document pickers. For a new picture, the app opens your device's camera app. The app supports Android 8.0 and later, English and Korean, and light and dark themes.
 
-Scanning, corrections, playback and exports are all free. A banner at the top introduces other Dotori apps from the developer. App catalog updates, notices and Google Play update checks may use the network. No account or subscription is required.
+Scanning, corrections, playback and exports are all free. A banner at the top shows Google ads or introduces other Dotori apps from the developer. Ads, app catalog updates, notices and Google Play update checks may use the network. No account or subscription is required.
 
 Open **Try a sample score**, check its signatures and change one note. Then play the phrase.
