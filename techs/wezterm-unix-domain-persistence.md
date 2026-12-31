@@ -73,3 +73,5 @@ This is the complete configuration I currently use. Save it as [`.wezterm.lua`](
 
 - [WezTerm: One Terminal, CJK and tmux](wezterm-windows-korean-tmux.md)
 - [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)
+- [WezTerm Shortcuts: Remember One Menu Key](wezterm-shortcut-menu.md)
+- [Herdr: Keep Your Coding AIs in One Place](herdr-in-wezterm.md)

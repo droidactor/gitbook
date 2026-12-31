@@ -121,7 +121,7 @@ end)
 
 `0.2cell` means one fifth of a character cell, so the border scales with the font size. Only the first `format-tab-title` handler in the file runs, so keep it in one place.
 
-Look again at the bottom left of the first screen: when the leader key Ctrl+U is pressed, a lavender block with a wave icon appears at the left end of the tab bar. It shows that WezTerm is waiting for the next key, and it uses the same lavender as the border. How to build it is in the leader indicator part of [the first post](wezterm-windows-korean-tmux.md). The keys you press after the leader are listed in the shortcut menu post.
+Look again at the bottom left of the first screen: when the leader key Ctrl+U is pressed, a lavender block with a wave icon appears at the left end of the tab bar. It shows that WezTerm is waiting for the next key, and it uses the same lavender as the border. How to build it is in the leader indicator part of [the first post](wezterm-windows-korean-tmux.md). The keys you press after the leader are listed in [the shortcut menu post](wezterm-shortcut-menu.md).
 
 ## Pick one theme for light mode and one for dark mode
 
@@ -184,3 +184,5 @@ Add `config.color_scheme = "Catppuccin Macchiato"` to your configuration file no
 - [WezTerm: One Terminal, CJK and tmux](wezterm-windows-korean-tmux.md)
 - [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)
 - [WezTerm 3: Sessions That Outlive Windows](wezterm-unix-domain-persistence.md)
+- [WezTerm Shortcuts: Remember One Menu Key](wezterm-shortcut-menu.md)
+- [Herdr: Keep Your Coding AIs in One Place](herdr-in-wezterm.md)

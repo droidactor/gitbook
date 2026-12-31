@@ -368,3 +368,5 @@ This is the complete configuration I currently use. Save it as [`.wezterm.lua`](
 
 - [WezTerm 2: Twenty Leader Shortcuts](wezterm-leader-cheatsheet.md)
 - [WezTerm 3: Sessions That Outlive Windows](wezterm-unix-domain-persistence.md)
+- [WezTerm Shortcuts: Remember One Menu Key](wezterm-shortcut-menu.md)
+- [Herdr: Keep Your Coding AIs in One Place](herdr-in-wezterm.md)
