@@ -55,3 +55,7 @@ Big files created by an app are safer cleared from that app than deleted directl
 The Recycle Bin and Disk Cleanup sweep only a fixed list. They miss the files that really eat space. WinDirStat draws file sizes as rectangle areas, so you see which file is the culprit at a glance. Installing it is one line: `winget install WinDirStat.WinDirStat`.
 
 Open a terminal now, install it and scan the C: drive once. When the scan finishes, click the largest rectangle. The name of the file that has stolen your space for months appears at the bottom.
+
+## Related articles
+
+- [Finding Files Instantly With Everything](everything-file-search-guide.md)
